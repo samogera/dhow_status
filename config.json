@@ -18,7 +18,7 @@
     { "id": "website", "name": "Website", "description": "dhowpartners.com", "url": "https://dhowpartners.com/" },
     { "id": "workspace", "name": "Dhow OS", "description": "Member, client and staff workspace", "url": "https://workspace.dhowpartners.com/login", "checks": ["database", "auth"] },
     { "id": "documents", "name": "Documents", "description": "Company document uploads and downloads", "checks": ["files"] },
-    { "id": "payments", "name": "Payments", "description": "Card and M-Pesa checkout for members and clients", "checks": ["paystack", "mpesa"] },
+    { "id": "payments", "name": "Payments", "description": "Card and mobile money checkout for members and clients", "checks": ["paystack", "mpesa"] },
     { "id": "messages", "name": "Email and SMS", "description": "Member, client and staff messages", "checks": ["email", "sms"] },
     { "id": "apps", "name": "Calendars and business checks", "description": "Calendar sync, business verification and scheduled jobs", "checks": ["google", "microsoft", "kyb", "jobs"] }
   ]
