@@ -1,16 +1,16 @@
 {
- "checked_at": "2026-11-30T13:35:25.451Z",
+ "checked_at": "2026-12-01T03:57:11.116Z",
  "overall": "up",
  "components": [
   {
    "id": "website",
    "state": "up",
-   "ms": 341
+   "ms": 110
   },
   {
    "id": "workspace",
    "state": "up",
-   "ms": 171
+   "ms": 130
   },
   {
    "id": "documents",
@@ -20,64 +20,64 @@
   {
    "id": "payments",
    "state": "up",
-   "ms": 381
+   "ms": 255
   },
   {
    "id": "messages",
    "state": "up",
-   "ms": 97
+   "ms": 116
   },
   {
    "id": "apps",
    "state": "up",
-   "ms": 177
+   "ms": 187
   }
  ],
  "services": [
   {
    "id": "website",
    "state": "up",
-   "ms": 119
+   "ms": 196
   },
   {
    "id": "workspace",
    "state": "up",
-   "ms": 1243
+   "ms": 1056
   },
   {
    "id": "database",
    "state": "up",
-   "ms": 174
+   "ms": 238
   },
   {
    "id": "auth",
    "state": "up",
-   "ms": 415
+   "ms": 613
   },
   {
    "id": "paystack",
    "state": "up",
-   "ms": 381
+   "ms": 255
   },
   {
    "id": "email",
    "state": "up",
-   "ms": 97
+   "ms": 116
   },
   {
    "id": "kyb",
    "state": "up",
-   "ms": 177
+   "ms": 187
   },
   {
    "id": "google",
    "state": "up",
-   "ms": 106
+   "ms": 122
   },
   {
    "id": "microsoft",
    "state": "up",
-   "ms": 145
+   "ms": 155
   }
  ]
 }
