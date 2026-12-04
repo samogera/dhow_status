@@ -88,5 +88,6 @@
       "name": "Dhow OS response time",
       "probe": "login"
     }
-  ]
+  ],
+  "data_base": "https://raw.githubusercontent.com/samogera/dhow_status/main/data/"
 }
