@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "id": "paystack-1798036504938",
+  "auto": true,
+  "components": [
+   "paystack"
+  ],
+  "title": "Paystack unavailable",
+  "impact": "major",
+  "status": "investigating",
+  "started_at": "2026-12-23T14:35:04.938Z",
+  "resolved_at": null,
+  "updates": [
+   {
+    "at": "2026-12-23T14:35:04.938Z",
+    "status": "investigating",
+    "body": "We're seeing problems with Paystack and are looking into it. We'll post an update here soon."
+   }
+  ]
+ }
+]
