@@ -7,10 +7,15 @@
   ],
   "title": "Paystack unavailable",
   "impact": "major",
-  "status": "investigating",
+  "status": "resolved",
   "started_at": "2026-12-23T14:35:04.938Z",
-  "resolved_at": null,
+  "resolved_at": "2026-12-23T14:40:05.207Z",
   "updates": [
+   {
+    "at": "2026-12-23T14:40:05.207Z",
+    "status": "resolved",
+    "body": "Paystack is working normally again. This incident has been resolved."
+   },
    {
     "at": "2026-12-23T14:35:04.938Z",
     "status": "investigating",
