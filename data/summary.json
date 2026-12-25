@@ -1,31 +1,31 @@
 {
- "checked_at": "2026-12-25T08:56:09.144Z",
+ "checked_at": "2026-12-25T09:01:08.914Z",
  "overall": "up",
  "components": [
   {
    "id": "website",
    "state": "up",
-   "ms": 279
+   "ms": 292
   },
   {
    "id": "workspace",
    "state": "up",
-   "ms": 469
+   "ms": 573
   },
   {
    "id": "records",
    "state": "up",
-   "ms": 154
+   "ms": 159
   },
   {
    "id": "paystack",
    "state": "up",
-   "ms": 538
+   "ms": 292
   },
   {
    "id": "dojah",
    "state": "up",
-   "ms": 179
+   "ms": 255
   }
  ]
 }
